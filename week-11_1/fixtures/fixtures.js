@@ -2,7 +2,6 @@ const base = require("@playwright/test");
 const { faker } = require("@faker-js/faker");
 const UserApi = require("../api/user.api.js");
 const ListingApi = require("../api/listing.api.js");
-const credentials = require("../test_data/userCredentials.json");
 
 function generateListingData(overrides = {}) {
   return {

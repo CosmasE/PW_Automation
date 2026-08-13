@@ -1,4 +1,3 @@
-// tests/login.spec.js
 const { test, expect } = require("../../fixtures/fixtures.js");
 const HomePage = require("../../page_objects/HomePage");
 const LogInPage = require("../../page_objects/LogInPage");
